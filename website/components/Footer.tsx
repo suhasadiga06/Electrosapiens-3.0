@@ -1,0 +1,38 @@
+import Link from "next/link"
+
+export default function Footer() {
+  return (
+    <footer className="border-t border-border mt-24">
+      <div className="section-wrap py-10">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div className="space-y-1">
+            <p className="font-sora font-semibold text-text text-sm">Electrosapiens 3.0</p>
+            <p className="text-xs text-muted leading-relaxed">
+              IEEE PES Student Branch Chapter, GAT<br />
+              Department of Electrical &amp; Electronics Engineering<br />
+              Global Academy of Technology, Bengaluru
+            </p>
+          </div>
+          <nav aria-label="Footer navigation" className="flex flex-col gap-1.5 text-xs text-muted">
+            <Link href="/rules/safety"  className="hover:text-text transition-colors">Safety Protocol</Link>
+            <Link href="/rules/judging" className="hover:text-text transition-colors">Judging &amp; Evaluation</Link>
+            <Link href="/contact"       className="hover:text-text transition-colors">Contact</Link>
+            <a
+              href="[GOOGLE_DRIVE_LINK]"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-text transition-colors"
+            >
+              Download Official Rulebook (PDF)
+            </a>
+          </nav>
+        </div>
+        <div className="mt-8 pt-6 border-t border-border">
+          <p className="text-xs text-muted font-mono">
+            Electrosapiens 3.0 &mdash; IEEE Bangalore Chapter Flagship Engineering Event
+          </p>
+        </div>
+      </div>
+    </footer>
+  )
+}

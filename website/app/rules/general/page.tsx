@@ -1,0 +1,52 @@
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "General Policies",
+  description: "General Policies for Electrosapiens 3.0.",
+}
+
+export default function GeneralPage() {
+  return (
+    <>
+      <section className="pt-24 pb-12 border-b border-border bg-surface2/30">
+        <div className="section-wrap max-w-3xl">
+          <p className="mono-label mb-4 text-accent">Rules &amp; Regulations</p>
+          <h1 className="font-sora text-4xl md:text-5xl font-bold text-text mb-6">
+            General Policies
+          </h1>
+          <p className="text-lg text-muted">
+            These policies apply to every participant, mentor, and judge, across both tracks, for the full duration of the event.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-16">
+        <div className="section-wrap max-w-3xl">
+          <div className="prose prose-invert prose-p:text-muted max-w-none space-y-12">
+            
+            <div>
+              <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Team size</h2>
+              <p>Maximum team size is four members, as stated in the Phase 1 submission requirements.</p>
+            </div>
+
+            <div>
+              <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Eligibility</h2>
+              <p>Open to currently enrolled students. Cross-college teams are permitted only with prior organizer approval.</p>
+            </div>
+
+            <div>
+              <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Code of conduct</h2>
+              <p>The IEEE Bangalore Chapter's standard code of conduct and anti-harassment policy applies to all participants, mentors, and judges for the full duration of the event.</p>
+            </div>
+
+            <div>
+              <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Intellectual property</h2>
+              <p>Teams retain ownership of what they build. By participating, teams grant IEEE Bangalore Chapter and the organizing institution a non-exclusive right to photograph, document, and showcase the project for promotional purposes.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </>
+  )
+}
