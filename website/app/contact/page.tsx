@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import CopyPhone from "@/components/CopyPhone"
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -37,27 +38,21 @@ export default function ContactPage() {
               <div className="bg-surface border border-border p-6 rounded-lg flex flex-col">
                 <span className="text-xs font-mono text-accent uppercase tracking-wider mb-2">Organizing Team</span>
                 <p className="text-lg font-medium text-text mb-1">Yashas Gowda P R</p>
-                <a href="tel:+919071694160" className="text-muted hover:text-accent transition-colors">
-                  +91 90716 94160
-                </a>
+                <CopyPhone number="+919071694160" />
               </div>
 
               {/* Card 2 */}
               <div className="bg-surface border border-border p-6 rounded-lg flex flex-col">
                 <span className="text-xs font-mono text-accent uppercase tracking-wider mb-2">Organizing Team</span>
                 <p className="text-lg font-medium text-text mb-1">Suhas Adiga</p>
-                <a href="tel:+919686642266" className="text-muted hover:text-accent transition-colors">
-                  +91 96866 42266
-                </a>
+                <CopyPhone number="+919686642266" />
               </div>
 
               {/* Card 3 */}
               <div className="bg-surface border border-border p-6 rounded-lg flex flex-col md:col-span-2">
                 <span className="text-xs font-mono text-accent uppercase tracking-wider mb-2">Faculty Coordinator</span>
                 <p className="text-lg font-medium text-text mb-1">Dr. Ruma Sinha</p>
-                <a href="tel:+919886098120" className="text-muted hover:text-accent transition-colors">
-                  +91 98860 98120
-                </a>
+                <CopyPhone number="+919886098120" />
               </div>
 
             </div>
