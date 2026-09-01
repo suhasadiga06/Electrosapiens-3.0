@@ -18,7 +18,7 @@ export default function Footer() {
             <Link href="/rules/judging" className="hover:text-text transition-colors">Judging &amp; Evaluation</Link>
             <Link href="/contact"       className="hover:text-text transition-colors">Contact</Link>
             <a
-              href="[GOOGLE_DRIVE_LINK]"
+              href="https://drive.google.com/drive/folders/1r86zCmzlUfv9DKJ4g08agu_4qFrzapWI?usp=drive_link"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-text transition-colors"

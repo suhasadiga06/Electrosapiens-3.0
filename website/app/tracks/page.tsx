@@ -16,20 +16,60 @@ export default function TracksPage() {
             Tracks Overview
           </h1>
           <p className="text-lg text-muted leading-relaxed">
-            Electrosapiens 3.0 is organized into two tracks. Every team selects one track and works within its constraints for the full duration of the event.
+            Electrosapiens 3.0 is organized into two tracks. Every team selects one track and works within its scope for the full 24 hours.
           </p>
         </div>
       </section>
 
       <section className="py-16 border-b border-border">
         <div className="section-wrap max-w-4xl">
-          <h2 className="text-2xl font-sora font-semibold mb-6">Which track is for you</h2>
-          <div className="prose prose-invert max-w-none text-muted">
+          <h2 className="text-2xl font-sora font-semibold mb-6">Choosing your track</h2>
+          <div className="prose max-w-none text-muted">
             <p>
-              Track 1 corresponds to participants building power and analog hardware directly, from discrete components, with no pre-assembled modules involved. Track 2 corresponds to participants building the intelligence and security layer on top of a permitted development board, interfaced to real sensors.
+              The distinction is one of emphasis, not difficulty. Both tracks are scored on equivalent rubrics and both are judged at the bench.
+            </p>
+            <p>
+              <strong>Track 1 concerns the physical circuit.</strong> Your central engineering problem is a power or analog design question: how current is routed, how a fault is detected and cleared, how a noisy signal is conditioned, how a converter is controlled. The circuit itself is the contribution.
+            </p>
+            <p>
+              <strong>Track 2 concerns the decision.</strong> Your central engineering problem is what a system concludes from sensor data and how reliably it acts on that conclusion &mdash; on-device, without a cloud round trip. The intelligence and its resilience are the contribution.
             </p>
             <p className="p-4 bg-surface border border-border rounded-md text-text">
-              <strong>As a general rule:</strong> if the core of a proposed idea is the physical circuit itself, it belongs in Track 1. If the core of the idea is the decision a board makes based on sensor data, it belongs in Track 2.
+              <strong>A useful test:</strong> if removing the microcontroller would remove the substance of your project, you are in Track 2. If removing it would leave a circuit that still does most of the work, you are in Track 1.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-b border-border bg-surface/30">
+        <div className="section-wrap max-w-4xl">
+          <h2 className="text-2xl font-sora font-semibold mb-6">What each track expects</h2>
+          <div className="prose max-w-none text-muted">
+            <p>
+              Across both tracks, the core function of your build &mdash; the circuit, the control logic, the decision-making &mdash; is expected to be your team's own design and construction. Commercially pre-assembled modules that substitute for that core function fall outside the scope of either track, regardless of cost.
+            </p>
+            <p>
+              Specific permitted controllers, budget caps, and sourcing requirements for each track are detailed on the BOM &amp; Sourcing page.
+            </p>
+            <p className="mt-4">
+              <Link href="/rules/bom" className="text-accent hover:underline font-medium">&rarr; BOM &amp; Sourcing</Link>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 border-b border-border">
+        <div className="section-wrap max-w-4xl">
+          <h2 className="text-2xl font-sora font-semibold mb-6">A note on solutions</h2>
+          <div className="prose max-w-none text-muted">
+            <p>
+              The problem statements that follow describe a condition and an objective. They do not describe a solution.
+            </p>
+            <p>
+              Teams choose which of the five statements in their track to pursue, and that choice is entirely the team's own &mdash; organizers do not assign problem statements. This is deliberate throughout: there is no expected topology, no reference architecture, and no correct component list. Two teams solving the same statement by entirely different means may both score highly.
+            </p>
+            <p>
+              What is assessed is whether your design works under observation, and whether your team can account for it.
             </p>
           </div>
         </div>
@@ -48,13 +88,13 @@ export default function TracksPage() {
                 <p className="text-muted font-medium">Theme: Hardwiring the Future of Energy</p>
               </div>
               <p className="text-muted mb-8 flex-1">
-                Track 1 is a discrete-hardware track. Fifteen problem statements are available, including a three-statement Aerospace &amp; Avionics extension. Full technical constraints and the complete list of problem statements are provided on the Track 1 page.
+                Five problem statements are offered. Each is scoped to be achievable within a 24-hour window by a team of three to four, and each has room for a build that is considerably more than achievable.
               </p>
               <Link 
                 href="/tracks/powercrafters"
                 className="inline-flex items-center justify-center w-full py-3 bg-accent hover:bg-accent-h text-white rounded-md font-medium transition-colors"
               >
-                View Track 1 Details
+                View Track 1 Problem Statements
               </Link>
             </div>
 
@@ -68,32 +108,15 @@ export default function TracksPage() {
                 <p className="text-muted font-medium">Theme: Applied Intelligence for Power Systems</p>
               </div>
               <p className="text-muted mb-8 flex-1">
-                Track 2 is an embedded-intelligence track built on a permitted development board. Four problem statements are available. Full technical constraints and the complete list of problem statements are provided on the Track 2 page.
+                Five problem statements are offered. Each centres on a decision that must be made on the device itself. A sensor that forwards readings to a dashboard is not an answer to any of these statements.
               </p>
               <Link 
                 href="/tracks/gridminds"
                 className="inline-flex items-center justify-center w-full py-3 bg-accent hover:bg-accent-h text-white rounded-md font-medium transition-colors"
               >
-                View Track 2 Details
+                View Track 2 Problem Statements
               </Link>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20">
-        <div className="section-wrap max-w-4xl">
-          <h2 className="text-2xl font-sora font-semibold mb-6">Selecting a problem statement</h2>
-          <div className="prose prose-invert max-w-none text-muted">
-            <p>
-              To prevent mentor time and bench equipment from bottlenecking around the same two or three popular problem statements, teams submit their top three preferred problem statements within their chosen track during Phase 2. 
-            </p>
-            <p>
-              Organizers then assign each team its final problem statement to balance load across mentors and equipment. A per-statement team cap will be announced alongside the Phase 2 shortlist results.
-            </p>
-            <p>
-              See the <Link href="/timeline" className="text-accent hover:underline">Timeline page</Link> for where this falls in the overall event schedule, and the <Link href="/rules/judging" className="text-accent hover:underline">Judging &amp; Evaluation page</Link> for how Phase 1 and Phase 2 are scored.
-            </p>
           </div>
         </div>
       </section>

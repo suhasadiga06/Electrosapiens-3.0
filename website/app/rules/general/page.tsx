@@ -22,16 +22,16 @@ export default function GeneralPage() {
 
       <section className="py-16">
         <div className="section-wrap max-w-3xl">
-          <div className="prose prose-invert prose-p:text-muted max-w-none space-y-12">
+          <div className="prose prose-p:text-muted max-w-none space-y-12">
             
             <div>
               <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Team size</h2>
-              <p>Maximum team size is four members, as stated in the Phase 1 submission requirements.</p>
+              <p>Three to four members per team.</p>
             </div>
 
             <div>
               <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Eligibility</h2>
-              <p>Open to currently enrolled students. Cross-college teams are permitted only with prior organizer approval.</p>
+              <p>Open to currently enrolled B.E. / B.Tech. students. Cross-college teams are permitted.</p>
             </div>
 
             <div>
@@ -41,7 +41,7 @@ export default function GeneralPage() {
 
             <div>
               <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Intellectual property</h2>
-              <p>Teams retain ownership of what they build. By participating, teams grant IEEE Bangalore Chapter and the organizing institution a non-exclusive right to photograph, document, and showcase the project for promotional purposes.</p>
+              <p>Teams retain ownership of what they build. By participating, teams grant the IEEE Bangalore Chapter and the organizing institution a non-exclusive right to photograph, document, and showcase the project for promotional purposes.</p>
             </div>
 
           </div>

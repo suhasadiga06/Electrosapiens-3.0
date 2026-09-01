@@ -9,15 +9,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg:       "#0A0A0F",
-        surface:  "#111118",
-        surface2: "#1A1A26",
-        border:   "#252535",
-        text:     "#EEEEF5",
-        muted:    "#8888A0",
-        accent:   "#2563EB",
-        accentH:  "#1D4ED8",
-        warn:     "#F59E0B",
+        bg:       "#F5F0E8",
+        surface:  "#EDE8DF",
+        surface2: "#E3DDD3",
+        border:   "#D0C9BD",
+        text:     "#1C1C28",
+        muted:    "#5C5C6E",
+        accent:   "#1E40AF",
+        accentH:  "#1E3A8A",
+        warn:     "#B45309",
       },
       fontFamily: {
         sora:  ["var(--font-sora)",  "sans-serif"],

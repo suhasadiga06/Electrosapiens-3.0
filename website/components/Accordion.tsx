@@ -29,7 +29,7 @@ export default function Accordion({ title, children, defaultOpen = false }: Acco
           isOpen ? "max-h-[1000px] py-5 border-t border-border opacity-100" : "max-h-0 py-0 opacity-0"
         }`}
       >
-        <div className="prose prose-invert prose-p:text-muted prose-strong:text-text max-w-none">
+        <div className="prose prose-p:text-muted prose-strong:text-text max-w-none">
           {children}
         </div>
       </div>

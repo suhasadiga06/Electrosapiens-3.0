@@ -56,25 +56,25 @@ export default function TimelinePage() {
           <div className="relative border-l border-border ml-4 md:ml-6 space-y-10 pb-4">
             
             <div className="relative pl-8 md:pl-10">
-              <div className="absolute w-3 h-3 bg-accent rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-bg"></div>
+              <div className="absolute w-3 h-3 bg-accent rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>
               <p className="font-mono text-sm text-accent mb-1">Hour 0</p>
               <p className="text-text">Check-in, BOM verification, Workstation Entry Pass issued.</p>
             </div>
 
             <div className="relative pl-8 md:pl-10">
-              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-bg"></div>
+              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>
               <p className="font-mono text-sm text-muted mb-1">Hour 0&ndash;1</p>
               <p className="text-text">Kickoff briefing, safety walkthrough, zone assignment.</p>
             </div>
 
             <div className="relative pl-8 md:pl-10">
-              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-bg"></div>
+              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>
               <p className="font-mono text-sm text-muted mb-1">Hour 1</p>
               <p className="text-text">Build begins.</p>
             </div>
 
             <div className="relative pl-8 md:pl-10">
-              <div className="absolute w-3 h-3 bg-warn rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-bg"></div>
+              <div className="absolute w-3 h-3 bg-warn rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>
               <p className="font-mono text-sm text-warn mb-1">Hour 6</p>
               <p className="text-text">
                 Checkpoint gate (Breadboard Clearance Gate for Track 1, Communication &amp; Sensor Gate for Track 2) &mdash; mandatory mentor sign-off before proceeding.
@@ -82,31 +82,31 @@ export default function TimelinePage() {
             </div>
 
             <div className="relative pl-8 md:pl-10">
-              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-bg"></div>
+              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>
               <p className="font-mono text-sm text-muted mb-1">~Hour 12</p>
               <p className="text-text">Meal break; optional mentor check-in round.</p>
             </div>
 
             <div className="relative pl-8 md:pl-10">
-              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-bg"></div>
+              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>
               <p className="font-mono text-sm text-muted mb-1">~Hour 18</p>
               <p className="text-text">Second mentor touchpoint &mdash; any team significantly behind schedule is flagged.</p>
             </div>
 
             <div className="relative pl-8 md:pl-10">
-              <div className="absolute w-3 h-3 bg-warn rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-bg"></div>
+              <div className="absolute w-3 h-3 bg-warn rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>
               <p className="font-mono text-sm text-warn mb-1">Hour 22</p>
               <p className="text-text">Submission deadline &mdash; builds must be in their final state.</p>
             </div>
 
             <div className="relative pl-8 md:pl-10">
-              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-bg"></div>
+              <div className="absolute w-3 h-3 bg-border rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>
               <p className="font-mono text-sm text-muted mb-1">Hour 22&ndash;24</p>
               <p className="text-text">Live Bench Demo (Track 1) or Live Edge Demo (Track 2), and Technical Viva, per team.</p>
             </div>
 
             <div className="relative pl-8 md:pl-10">
-              <div className="absolute w-3 h-3 bg-accent rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-bg"></div>
+              <div className="absolute w-3 h-3 bg-accent rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>
               <p className="font-mono text-sm text-accent mb-1">Hour 24</p>
               <p className="text-text">Results and closing.</p>
             </div>
