@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import Image from "next/image"
+import CopyPhone from "@/components/CopyPhone"
 
 export const metadata: Metadata = {
   title: "Home",
@@ -306,19 +307,19 @@ export default function HomePage() {
                 <ul className="space-y-3">
                   <li>
                     <p className="text-text font-medium leading-snug text-sm">Yashas Gowda P R</p>
-                    <p className="text-muted text-xs">90716 94160</p>
+                    <CopyPhone number="+919071694160" compact />
                   </li>
                   <li>
                     <p className="text-text font-medium leading-snug text-sm">Suhas Adiga</p>
-                    <p className="text-muted text-xs">96866 42266</p>
+                    <CopyPhone number="+919686642266" compact />
                   </li>
                   <li>
                     <p className="text-text font-medium leading-snug text-sm">Deeksha S</p>
-                    <p className="text-muted text-xs">7411287240</p>
+                    <CopyPhone number="+917411287240" compact />
                   </li>
                   <li>
                     <p className="text-text font-medium leading-snug text-sm">Anusha KV</p>
-                    <p className="text-muted text-xs">7975027654</p>
+                    <CopyPhone number="+917975027654" compact />
                   </li>
                 </ul>
               </div>
