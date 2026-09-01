@@ -284,11 +284,11 @@ export default function HomePage() {
               <div>
                 <h4 className="text-xl font-sora font-semibold text-text mb-5 pb-3 border-b border-border">Driving Committee</h4>
                 <ul className="space-y-3">
-                  <li className="text-text font-medium leading-snug text-sm">Dr. Srinivasan S</li>
-                  <li className="text-text font-medium leading-snug text-sm">Afroz Pasha</li>
-                  <li className="text-text font-medium leading-snug text-sm">Dr. Jayachitra G</li>
-                  <li className="text-text font-medium leading-snug text-sm">Balagopal Reddy G</li>
                   <li className="text-text font-medium leading-snug text-sm">Dr. Ruma Sinha</li>
+                  <li className="text-text font-medium leading-snug text-sm">Dr. Jayachitra G</li>
+                  <li className="text-text font-medium leading-snug text-sm">Dr. Srinivasan S</li>
+                  <li className="text-text font-medium leading-snug text-sm">Prof. Balagopal Reddy G</li>
+                  <li className="text-text font-medium leading-snug text-sm">Prof. Afroz Pasha</li>
                 </ul>
               </div>
 
