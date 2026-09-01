@@ -63,31 +63,63 @@ export default function HomePage() {
       <section className="pt-12 pb-12 border-b-2 border-slate-200">
         <div className="section-wrap max-w-4xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            {/* Track 1 */}
             <Link href="/tracks/powercrafters" className="block group">
-              <div className="bg-white border border-border p-8 rounded-xl shadow-sm h-full group-hover:border-slate-400 transition-colors">
-                <h3 className="text-xl font-sora font-semibold text-[#1E293B] mb-4">
-                  Track 1 &mdash; PowerCrafters
-                </h3>
-                <p className="text-slate-600 leading-relaxed">
-                  Hardwiring the Future of Energy.<br/>
-                  Power electronics and analog design, built from discrete components.
-                </p>
+              <div className="relative bg-white border border-border rounded-xl shadow-sm h-full overflow-hidden transition-all duration-200 group-hover:shadow-md group-hover:border-[#1E3A8A]/40">
+                {/* Accent top bar */}
+                <div className="h-1 w-full bg-[#1E3A8A]" />
+                <div className="p-8">
+                  {/* Track badge */}
+                  <span className="inline-block font-sora text-[11px] font-semibold uppercase tracking-widest text-[#1E3A8A] bg-[#EEF2FF] px-2.5 py-1 rounded mb-4">
+                    Track 01
+                  </span>
+                  <h3 className="text-xl font-sora font-semibold text-[#1E293B] mb-3">
+                    PowerCrafters
+                  </h3>
+                  <p className="text-slate-500 leading-relaxed text-base mb-6">
+                    Hardwiring the Future of Energy — power electronics and analog design, built from discrete components.
+                  </p>
+                  <span className="inline-flex items-center gap-1.5 text-[#1E3A8A] text-sm font-medium group-hover:gap-3 transition-all duration-200">
+                    View problem statements
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M3 8h10M9 4l4 4-4 4"/>
+                    </svg>
+                  </span>
+                </div>
               </div>
             </Link>
+
+            {/* Track 2 */}
             <Link href="/tracks/gridminds" className="block group">
-              <div className="bg-white border border-border p-8 rounded-xl shadow-sm h-full group-hover:border-slate-400 transition-colors">
-                <h3 className="text-xl font-sora font-semibold text-[#1E293B] mb-4">
-                  Track 2 &mdash; GridMinds
-                </h3>
-                <p className="text-slate-600 leading-relaxed">
-                  Applied Intelligence for Power Systems.<br/>
-                  Embedded intelligence and security on real hardware.
-                </p>
+              <div className="relative bg-white border border-border rounded-xl shadow-sm h-full overflow-hidden transition-all duration-200 group-hover:shadow-md group-hover:border-[#1E3A8A]/40">
+                {/* Accent top bar */}
+                <div className="h-1 w-full bg-[#1E3A8A]" />
+                <div className="p-8">
+                  {/* Track badge */}
+                  <span className="inline-block font-sora text-[11px] font-semibold uppercase tracking-widest text-[#1E3A8A] bg-[#EEF2FF] px-2.5 py-1 rounded mb-4">
+                    Track 02
+                  </span>
+                  <h3 className="text-xl font-sora font-semibold text-[#1E293B] mb-3">
+                    GridMinds
+                  </h3>
+                  <p className="text-slate-500 leading-relaxed text-base mb-6">
+                    Applied Intelligence for Power Systems — embedded intelligence and security on real hardware.
+                  </p>
+                  <span className="inline-flex items-center gap-1.5 text-[#1E3A8A] text-sm font-medium group-hover:gap-3 transition-all duration-200">
+                    View problem statements
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M3 8h10M9 4l4 4-4 4"/>
+                    </svg>
+                  </span>
+                </div>
               </div>
             </Link>
+
           </div>
         </div>
       </section>
+
 
       {/* At-a-glance strip — animated ticker */}
       <section className="bg-accent text-white py-3 border-b border-border overflow-hidden">

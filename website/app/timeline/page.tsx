@@ -21,26 +21,19 @@ export default function TimelinePage() {
       <section className="py-16 border-b border-border">
         <div className="section-wrap max-w-3xl">
           <h2 className="text-2xl font-sora font-semibold text-text mb-4">Key dates</h2>
-          <p className="text-muted mb-8">
-            Exact calendar dates will be announced once the venue and start time are confirmed.
-          </p>
 
           <div className="overflow-hidden border border-border rounded-lg bg-surface text-sm md:text-base">
             <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
               <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Registration closes</div>
-              <div className="p-4 sm:w-1/2 text-muted italic">[To be announced]</div>
+              <div className="p-4 sm:w-1/2 text-text font-semibold">10 September 2026</div>
             </div>
             <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
-              <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Phase 1 idea submission</div>
-              <div className="p-4 sm:w-1/2 text-muted italic">[To be announced]</div>
-            </div>
-            <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
-              <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Phase 1 results</div>
-              <div className="p-4 sm:w-1/2 text-muted italic">[To be announced]</div>
+              <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Screening results</div>
+              <div className="p-4 sm:w-1/2 text-muted italic">Dates will be announced</div>
             </div>
             <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
               <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Final event</div>
-              <div className="p-4 sm:w-1/2 text-muted italic">[To be announced]</div>
+              <div className="p-4 sm:w-1/2 text-text font-semibold">25–26 September 2026</div>
             </div>
           </div>
         </div>
@@ -113,11 +106,7 @@ export default function TimelinePage() {
 
           </div>
           
-          <div className="mt-8 pt-8 border-t border-border">
-            <p className="text-sm text-muted">
-              For what happens at each checkpoint and demo segment, see <Link href="/rules/judging" className="text-accent hover:underline">Rules &amp; Regulations &mdash; Judging &amp; Evaluation</Link>.
-            </p>
-          </div>
+
         </div>
       </section>
     </>

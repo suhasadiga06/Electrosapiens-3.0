@@ -28,10 +28,9 @@ const NAV: NavItem[] = [
   {
     label: "Rules & Regulations",
     children: [
-      { label: "Safety Protocol",      href: "/rules/safety" },
-      { label: "General Policies",     href: "/rules/general" },
-      { label: "BOM & Sourcing",       href: "/rules/bom" },
-      { label: "Judging & Evaluation", href: "/rules/judging" },
+      { label: "Safety Protocol",  href: "/rules/safety" },
+      { label: "General Policies",  href: "/rules/general" },
+      { label: "BOM & Sourcing",    href: "/rules/bom" },
     ],
   },
   { label: "Timeline", href: "/timeline" },
@@ -126,7 +125,7 @@ export default function NavDrawer({ open, onClose }: Props) {
 
         <div className="px-6 py-5 border-t border-border">
           <a
-            href="[GOOGLE_DRIVE_LINK]"
+            href="https://drive.google.com/drive/folders/1r86zCmzlUfv9DKJ4g08agu_4qFrzapWI?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm text-muted hover:text-text transition-colors"

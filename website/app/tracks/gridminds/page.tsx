@@ -34,23 +34,23 @@ export default function GridMindsPage() {
           
           <div className="space-y-4">
             <Accordion title="Theme 1 &mdash; Edge-AI Predictive Maintenance Node">
-              <p><strong>Scenario:</strong> Industrial motors often fail from bearing wear that develops gradually over weeks but manifests as a fast mechanical failure within milliseconds. Sending sensor data to the cloud for analysis introduces latency far too slow to catch this kind of fast-developing fault, and a network outage removes monitoring entirely at the moment it may be needed most.</p>
-              <p><strong>Objective:</strong> Build an edge monitoring node that performs on-device signal analysis to continuously assess motor health and raise a local alarm the moment a developing fault is detected, without relying on a cloud connection. The node should distinguish a genuinely developing fault from ordinary variation in how the motor runs. The resulting alert should arrive quickly enough to be actionable.</p>
+              <p><strong>Scenario:</strong> Industrial motors fail unexpectedly due to bearing wear; cloud analysis is too slow to catch fast mechanical failures. A network outage removes monitoring entirely at the exact moment it may be needed most.</p>
+              <p><strong>Objective:</strong> Build an edge monitoring node with on-device FFT or anomaly-detection logic that classifies motor health and triggers a local alarm without cloud latency. The node should distinguish a genuinely developing fault from ordinary variation in how the motor runs.</p>
             </Accordion>
 
             <Accordion title="Theme 2 &mdash; Secure CAN-Bus Intrusion Detection &amp; Isolation">
-              <p><strong>Scenario:</strong> Software-defined vehicles rely on internal CAN networks designed for reliability rather than authentication, which means any connected node can transmit any frame identifier on the bus. This makes it practically possible for an unauthorized device to inject spoofed messages into a vehicle's internal communication, with real safety implications if left undetected.</p>
-              <p><strong>Objective:</strong> Build an inline guard node that monitors CAN frame traffic in real time and isolates the bus the moment it detects an unauthorized or spoofed frame. The node needs to make this call within the timing budget the bus itself operates on, since a slow response defeats the purpose of the protection. The system should reliably distinguish a genuine intrusion from ordinary bus traffic.</p>
+              <p><strong>Scenario:</strong> Software-defined vehicles are vulnerable to spoofing attacks on their internal CAN networks. Because the protocol was designed for reliability rather than authentication, any connected node can transmit any frame identifier on the bus.</p>
+              <p><strong>Objective:</strong> Build an inline Guard Node that analyzes CAN frame IDs in real time and isolates the bus on detecting an unauthorized frame. The node needs to make this call within the timing budget the bus itself operates on, since a slow response defeats the purpose.</p>
             </Accordion>
 
             <Accordion title="Theme 3 &mdash; Off-Grid Mesh Emergency Communications &amp; Sensor Relay">
-              <p><strong>Scenario:</strong> Substation failures and natural hazards routinely damage or destroy cellular and internet infrastructure across a wide area, precisely when coordination and telemetry are most needed. Relying on conventional networks in this kind of scenario is unreliable by design, since the same event that creates the emergency often takes down the infrastructure meant to report on it.</p>
-              <p><strong>Objective:</strong> Build a self-healing wireless mesh network that routes telemetry across multiple nodes to a base station without depending on Wi-Fi routers or internet connectivity. The network should continue functioning as individual nodes drop out or link quality degrades, rerouting around failures automatically. The resulting mesh should scale to a meaningful number of nodes while remaining functional under real-world radio conditions.</p>
+              <p><strong>Scenario:</strong> Substation disasters or natural hazards frequently destroy cellular and internet infrastructure. This tends to happen precisely when coordination and telemetry are needed most.</p>
+              <p><strong>Objective:</strong> Build a self-healing wireless mesh network that routes telemetry across nodes to a base station without Wi-Fi routers or internet. The network should keep functioning as individual nodes drop out, rerouting around failures automatically.</p>
             </Accordion>
 
             <Accordion title="Theme 4 &mdash; Hardware-Authenticated Smart Energy Gateway">
-              <p><strong>Scenario:</strong> Renewable microgrids are increasingly exposed to cyber-physical attacks in which a compromised or spoofed meter reports fabricated consumption or generation data to a utility. Because financial settlements and operational decisions are made directly from this data, an attacker who can convincingly fake a reading can cause real financial and operational harm.</p>
-              <p><strong>Objective:</strong> Build an energy metering gateway that signs power telemetry using hardware-based cryptography before it is transmitted onward, so a receiving system can verify the data actually originated from a trusted device. The gateway should manage its cryptographic keys securely and handle verification failures in a well-defined way. The result should be a metering system a downstream utility can trust with confidence.</p>
+              <p><strong>Scenario:</strong> Renewable microgrids face cyber-physical threats where spoofed power meters send fake data to utilities. Because financial settlements are made directly from this data, a convincingly faked reading can cause real operational harm.</p>
+              <p><strong>Objective:</strong> Build an energy metering gateway that signs power telemetry with hardware cryptography before transmission. The gateway should manage its keys securely and handle a failed verification in a well-defined way.</p>
             </Accordion>
 
             <Accordion title="Theme 5 &mdash; Off-Grid Flash Flood Early Warning Systems">

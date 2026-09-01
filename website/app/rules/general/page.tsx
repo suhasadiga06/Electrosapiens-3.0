@@ -44,6 +44,11 @@ export default function GeneralPage() {
               <p>Teams retain ownership of what they build. By participating, teams grant the IEEE Bangalore Chapter and the organizing institution a non-exclusive right to photograph, document, and showcase the project for promotional purposes.</p>
             </div>
 
+            <div>
+              <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Catering</h2>
+              <p>Meals and refreshments are provided to all participants for the duration of the event. No outside food arrangements are necessary.</p>
+            </div>
+
           </div>
         </div>
       </section>

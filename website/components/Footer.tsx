@@ -15,7 +15,8 @@ export default function Footer() {
           </div>
           <nav aria-label="Footer navigation" className="flex flex-col gap-1.5 text-xs text-muted">
             <Link href="/rules/safety"  className="hover:text-text transition-colors">Safety Protocol</Link>
-            <Link href="/rules/judging" className="hover:text-text transition-colors">Judging &amp; Evaluation</Link>
+            <Link href="/rules/general" className="hover:text-text transition-colors">General Policies</Link>
+            <Link href="/rules/bom"     className="hover:text-text transition-colors">BOM &amp; Sourcing</Link>
             <Link href="/contact"       className="hover:text-text transition-colors">Contact</Link>
             <a
               href="https://drive.google.com/drive/folders/1r86zCmzlUfv9DKJ4g08agu_4qFrzapWI?usp=drive_link"
