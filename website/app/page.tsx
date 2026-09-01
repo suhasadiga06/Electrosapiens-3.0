@@ -38,8 +38,9 @@ export default function HomePage() {
             </div>
           </div>
 
-          <p className="font-mono text-xs md:text-sm uppercase tracking-[0.15em] font-bold text-slate-500 mb-4">
-            IEEE BANGALORE CHAPTER &mdash; FLAGSHIP ENGINEERING EVENT
+          <p className="font-mono text-xs md:text-sm uppercase tracking-[0.15em] font-bold text-slate-500 mb-4 leading-relaxed max-w-3xl mx-auto">
+            IEEE PES BANGALORE CHAPTER &mdash; FLAGSHIP EVENT<br />
+            DEPARTMENT OF ELECTRICAL AND ELECTRONICS ENGINEERING GAT
           </p>
           <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#1E293B] mb-4 px-2">
             Electrosapiens 3.0

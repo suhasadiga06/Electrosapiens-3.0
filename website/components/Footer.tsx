@@ -30,7 +30,7 @@ export default function Footer() {
         </div>
         <div className="mt-8 pt-6 border-t border-border">
           <p className="text-xs text-muted font-mono">
-            Electrosapiens 3.0 &mdash; IEEE Bangalore Chapter Flagship Engineering Event
+            Electrosapiens 3.0 &mdash; IEEE PES Bangalore Chapter Flagship Event | Department of Electrical and Electronics Engineering GAT
           </p>
         </div>
       </div>
