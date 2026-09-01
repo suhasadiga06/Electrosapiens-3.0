@@ -27,81 +27,40 @@ Render each of the following as an individual card or accordion item.
 
 ---
 
-### Problem Statement S1 — Edge-AI Predictive Maintenance Node
+### Theme 1 — Edge-AI Predictive Maintenance Node
 
-**Scenario:** Industrial motors fail unexpectedly due to bearing wear;
-cloud analysis is too slow to catch fast mechanical failures.
+**Scenario:** Industrial motors fail unexpectedly due to bearing wear; cloud analysis is too slow to catch fast mechanical failures. A network outage removes monitoring entirely at the exact moment it may be needed most.
 
-**Objective:** Build an edge monitoring node with on-device FFT or
-anomaly-detection logic that classifies motor health and triggers a
-local alarm without cloud latency.
-
-**System requirements:**
-1. Acquire live vibration and thermal data from sensor breakouts.
-2. Implement genuine on-device signal processing — FFT or an
-   equivalent method — to classify motor health; a cloud pass-through
-   does not satisfy this requirement.
-3. Trigger a local hardware alarm the instant an anomaly is
-   classified.
-4. Be able to explain and live-modify the core detection logic on
-   request.
+**Objective:** Build an edge monitoring node with on-device FFT or anomaly-detection logic that classifies motor health and triggers a local alarm without cloud latency. The node should distinguish a genuinely developing fault from ordinary variation in how the motor runs.
 
 ---
 
-### Problem Statement S2 — Secure CAN-Bus Intrusion Detection & Isolation
+### Theme 2 — Secure CAN-Bus Intrusion Detection & Isolation
 
-**Scenario:** Software-defined vehicles are vulnerable to spoofing
-attacks on their internal CAN networks.
+**Scenario:** Software-defined vehicles are vulnerable to spoofing attacks on their internal CAN networks. Because the protocol was designed for reliability rather than authentication, any connected node can transmit any frame identifier on the bus.
 
-**Objective:** Build an inline guard node that analyzes CAN frame IDs
-in real time and isolates the bus on detecting an unauthorized frame.
-
-**System requirements:**
-1. Establish two-node CAN communication with correct transceivers and
-   bus termination.
-2. Build an inline guard node that analyzes frame IDs and timing in
-   real time.
-3. Actuate a physical isolation output on detecting an unauthorized
-   frame or injection attack.
-4. Stream a security log over Wi-Fi or Bluetooth Low Energy.
+**Objective:** Build an inline Guard Node that analyzes CAN frame IDs in real time and isolates the bus on detecting an unauthorized frame. The node needs to make this call within the timing budget the bus itself operates on, since a slow response defeats the purpose.
 
 ---
 
-### Problem Statement S3 — Off-Grid Mesh Emergency Communications & Sensor Relay
+### Theme 3 — Off-Grid Mesh Emergency Communications & Sensor Relay
 
-**Scenario:** Substation disasters or natural hazards frequently
-destroy cellular and internet infrastructure.
+**Scenario:** Substation disasters or natural hazards frequently destroy cellular and internet infrastructure. This tends to happen precisely when coordination and telemetry are needed most.
 
-**Objective:** Build a self-healing wireless mesh network that routes
-telemetry across nodes to a base station without Wi-Fi routers or
-internet access.
-
-**System requirements:**
-1. Deploy three or more nodes forming a genuine multi-hop wireless
-   mesh; a single direct link relabeled as a mesh does not satisfy this
-   requirement.
-2. Route live sensor telemetry across intermediate nodes to a central
-   base station display.
-3. Demonstrate self-healing behaviour when a node is powered down
-   mid-operation.
-4. Operate entirely without Wi-Fi routers or internet connectivity.
+**Objective:** Build a self-healing wireless mesh network that routes telemetry across nodes to a base station without Wi-Fi routers or internet. The network should keep functioning as individual nodes drop out, rerouting around failures automatically.
 
 ---
 
-### Problem Statement S4 — Hardware-Authenticated Smart Energy Gateway
+### Theme 4 — Hardware-Authenticated Smart Energy Gateway
 
-**Scenario:** Renewable microgrids face cyber-physical threats where
-spoofed power meters send fake data to utilities.
+**Scenario:** Renewable microgrids face cyber-physical threats where spoofed power meters send fake data to utilities. Because financial settlements are made directly from this data, a convincingly faked reading can cause real operational harm.
 
-**Objective:** Build an energy metering gateway that signs power
-telemetry with hardware cryptography before transmission.
+**Objective:** Build an energy metering gateway that signs power telemetry with hardware cryptography before transmission. The gateway should manage its keys securely and handle a failed verification in a well-defined way.
 
-**System requirements:**
-1. Acquire live power (current and voltage) telemetry from sensor
-   breakouts.
-2. Sign each telemetry reading using hardware cryptography — an ESP32
-   crypto accelerator or HMAC, for example — before transmission.
-3. Reject and flag a spoofed or unsigned reading injected live by a
-   judge.
-4. Display verification status, accepted or rejected, for each
-   reading.
+---
+
+### Theme 5 — Off-Grid Flash Flood Early Warning Systems
+
+**Scenario:** In disasters such as Nepal\'s August 2026 glacial lake outburst flood, a flood wave can reach downstream villages within minutes of the triggering event upstream, leaving very little time to react. The same event that causes the flood frequently destroys the roads, bridges, and cell towers a warning would normally travel through — disabling the very infrastructure a warning system would depend on.
+
+**Objective:** Build a hardware early-warning node that detects a rapid rise in water level or ground vibration consistent with an upstream debris flow, and relays that alert downstream over a communication path that survives the same event that disables cellular infrastructure. The system needs to reach a decision and transmit its alert within a short time window, and to keep operating reliably on its own power over long unattended periods.
