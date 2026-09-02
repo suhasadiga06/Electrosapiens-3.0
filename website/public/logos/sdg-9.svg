@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" role="img" aria-label="UN Sustainable Development Goal 9: Industry, Innovation and Infrastructure">
+  <rect width="260" height="260" fill="#FD6925"/>
+  <text x="20" y="52" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">9</text>
+  <g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">
+    <!-- cube 1 (left) -->
+    <path d="M70 116 L98 130 L98 168 L70 154 Z"/>
+    <path d="M98 130 L126 116 L126 154 L98 168 Z"/>
+    <path d="M70 116 L98 102 L126 116 L98 130 Z"/>
+    <!-- cube 2 (right) -->
+    <path d="M126 130 L154 144 L154 182 L126 168 Z"/>
+    <path d="M154 144 L182 130 L182 168 L154 182 Z"/>
+    <path d="M126 130 L154 116 L182 130 L154 144 Z"/>
+    <!-- cube 3 (top) -->
+    <path d="M98 74 L126 88 L126 126 L98 112 Z"/>
+    <path d="M126 88 L154 74 L154 112 L126 126 Z"/>
+    <path d="M98 74 L126 60 L154 74 L126 88 Z"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="98" cy="102" r="8"/>
+    <circle cx="154" cy="116" r="8"/>
+    <circle cx="126" cy="60" r="8"/>
+  </g>
+  <text x="20" y="196" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="0.3">
+    <tspan x="20" dy="0">INDUSTRY,</tspan>
+    <tspan x="20" dy="20">INNOVATION AND</tspan>
+    <tspan x="20" dy="20">INFRASTRUCTURE</tspan>
+  </text>
+</svg>

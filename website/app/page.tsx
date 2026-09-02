@@ -39,15 +39,15 @@ export default function HomePage() {
             </div>
           </div>
 
-          <p className="font-mono text-xs md:text-sm uppercase tracking-[0.15em] font-bold text-slate-500 mb-4 leading-relaxed max-w-3xl mx-auto">
+          <p className="font-mono text-sm sm:text-base md:text-lg uppercase tracking-[0.15em] font-extrabold text-slate-700 mb-4 leading-relaxed max-w-3xl mx-auto">
             IEEE PES BANGALORE CHAPTER &mdash; FLAGSHIP EVENT<br />
-            DEPARTMENT OF ELECTRICAL AND ELECTRONICS ENGINEERING GAT
+            DEPARTMENT OF ELECTRICAL AND ELECTRONICS ENGINEERING, GAT
           </p>
           <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#1E293B] mb-4 px-2">
             Electrosapiens 3.0
           </h1>
-          <p className="text-base sm:text-lg md:text-xl text-slate-600 mb-6 max-w-2xl mx-auto px-4">
-            A 24-hour hardware hackathon in power electronics and applied grid intelligence.
+          <p className="text-base sm:text-lg md:text-xl font-bold uppercase tracking-wide text-slate-800 mb-6 max-w-2xl mx-auto px-4">
+            A 24 HOUR HARDWARE HACKATHON
           </p>
           
           <a
@@ -380,6 +380,24 @@ export default function HomePage() {
               <svg className="w-5 h-5 mr-3 text-white/80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
               Open Official Rulebook &amp; Themes
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* SDG alignment */}
+      <section className="py-12 border-t-2 border-slate-200 bg-surface2/30">
+        <div className="section-wrap max-w-4xl">
+          <div className="flex flex-wrap justify-center gap-5">
+            <img
+              src="/logos/sdg-9.svg"
+              alt="UN Sustainable Development Goal 9"
+              className="h-28 w-28 sm:h-32 sm:w-32 rounded-lg shadow-sm"
+            />
+            <img
+              src="/logos/sdg-11.svg"
+              alt="UN Sustainable Development Goal 11"
+              className="h-28 w-28 sm:h-32 sm:w-32 rounded-lg shadow-sm"
+            />
           </div>
         </div>
       </section>
