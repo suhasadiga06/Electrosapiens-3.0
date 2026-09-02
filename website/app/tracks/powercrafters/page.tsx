@@ -40,7 +40,7 @@ export default function PowerCraftersPage() {
 
             <Accordion title="Theme 2 &mdash; The Peak-Power Harvester (MPPT)">
               <p><strong>Scenario:</strong> Solar panels are inefficient unless operated at their exact optimal voltage/current point, which shifts constantly. A system that simply connects a load directly to the panel leaves real energy unharvested as conditions change through the day.</p>
-              <p><strong>Objective:</strong> Build a synchronous buck converter and program continuous maximum-power-point tracking. The converter should track genuine changes in irradiance, including sudden shading, without losing stability.</p>
+              <p><strong>Objective:</strong> Build a converter and program continuous maximum-power-point tracking. The converter should track genuine changes in irradiance, including sudden shading, without losing stability.</p>
             </Accordion>
 
             <Accordion title="Theme 3 &mdash; The Active Power Conditioner (PFC)">

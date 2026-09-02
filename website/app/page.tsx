@@ -16,26 +16,26 @@ export default function HomePage() {
         <div className="section-wrap text-center relative z-10 flex flex-col items-center">
           
           {/* Sponsor/Organizer Logos */}
-          <div className="flex flex-row flex-nowrap items-center justify-center gap-6 md:gap-12 mb-10 w-full max-w-6xl mx-auto overflow-x-auto">
+          <div className="flex flex-row flex-nowrap items-center justify-center gap-2 sm:gap-6 md:gap-12 mb-10 w-full max-w-6xl mx-auto">
             {/* 1. PELS GAT */}
-            <div className="h-16 md:h-24 flex-shrink-0 mix-blend-multiply">
-              <img src="/logos/PELS GAT.jpeg" alt="PELS GAT" className="h-full w-auto object-contain" />
+            <div className="h-10 sm:h-16 md:h-24 min-w-0 flex-shrink mix-blend-multiply">
+              <img src="/logos/PELS GAT.jpeg" alt="PELS GAT" className="h-full w-auto max-w-full object-contain" />
             </div>
             {/* 2. PES */}
-            <div className="h-16 md:h-24 flex-shrink-0 mix-blend-multiply">
-              <img src="/logos/PES.jpeg" alt="PES" className="h-full w-auto object-contain" />
+            <div className="h-10 sm:h-16 md:h-24 min-w-0 flex-shrink mix-blend-multiply">
+              <img src="/logos/PES.jpeg" alt="PES" className="h-full w-auto max-w-full object-contain" />
             </div>
             {/* 3. GAT (Center, Larger) */}
-            <div className="h-24 md:h-36 flex-shrink-0 mix-blend-multiply px-4">
-              <img src="/logos/GAT.jpeg" alt="GAT" className="h-full w-auto object-contain" />
+            <div className="h-14 sm:h-24 md:h-36 min-w-0 flex-shrink mix-blend-multiply px-1 sm:px-4">
+              <img src="/logos/GAT.jpeg" alt="GAT" className="h-full w-auto max-w-full object-contain" />
             </div>
             {/* 4. PES GAT */}
-            <div className="h-16 md:h-24 flex-shrink-0 mix-blend-multiply">
-              <img src="/logos/PES GAT.jpeg" alt="PES GAT" className="h-full w-auto object-contain" />
+            <div className="h-10 sm:h-16 md:h-24 min-w-0 flex-shrink mix-blend-multiply">
+              <img src="/logos/PES GAT.jpeg" alt="PES GAT" className="h-full w-auto max-w-full object-contain" />
             </div>
             {/* 5. PELS */}
-            <div className="h-12 md:h-20 flex-shrink-0 mix-blend-multiply">
-              <img src="/logos/PELS.jpeg" alt="PELS" className="h-full w-auto object-contain" />
+            <div className="h-8 sm:h-12 md:h-20 min-w-0 flex-shrink mix-blend-multiply">
+              <img src="/logos/PELS.jpeg" alt="PELS" className="h-full w-auto max-w-full object-contain" />
             </div>
           </div>
 
