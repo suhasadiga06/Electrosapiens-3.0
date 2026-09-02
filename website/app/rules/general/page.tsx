@@ -35,6 +35,12 @@ export default function GeneralPage() {
             </div>
 
             <div>
+              <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Selection and the screening presentation</h2>
+              <p>Registration does not by itself confirm a place in the on-site hackathon. After registration closes, every registered team presents its chosen problem statement and proposed solution approach in a live online screening presentation before a panel.</p>
+              <p>Because registrations are expected to exceed the capacity of the on-site build, this round is selective. The panel shortlists around 50 teams across both tracks, ranked within each track, to take part in the 24-hour hackathon. The panel's selection decision is final. Every team that presents receives written feedback on its screening, whether shortlisted or not.</p>
+            </div>
+
+            <div>
               <h2 className="font-sora text-2xl font-bold text-text mb-4 border-l-4 border-accent pl-4">Code of conduct</h2>
               <p>The IEEE Bangalore Chapter's standard code of conduct and anti-harassment policy applies to all participants, mentors, and judges for the full duration of the event.</p>
             </div>

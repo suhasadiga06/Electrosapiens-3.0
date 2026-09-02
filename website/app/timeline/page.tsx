@@ -28,6 +28,10 @@ export default function TimelinePage() {
               <div className="p-4 sm:w-1/2 text-text font-semibold">10 September 2026</div>
             </div>
             <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
+              <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Screening presentation</div>
+              <div className="p-4 sm:w-1/2 text-muted italic">Dates will be announced</div>
+            </div>
+            <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
               <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Screening results</div>
               <div className="p-4 sm:w-1/2 text-muted italic">Dates will be announced</div>
             </div>
@@ -35,6 +39,13 @@ export default function TimelinePage() {
               <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Final event</div>
               <div className="p-4 sm:w-1/2 text-text font-semibold">25–26 September 2026</div>
             </div>
+          </div>
+
+          <div className="mt-8 border-l-2 border-accent pl-5">
+            <h3 className="text-lg font-sora font-semibold text-text mb-2">Screening presentation</h3>
+            <p className="text-muted leading-relaxed">
+              After registration closes, every registered team presents its chosen problem statement and proposed solution approach in a live online screening presentation. Registrations are expected to exceed the capacity of the on-site build, so this round is selective: a panel shortlists around 50 teams across both tracks to advance to the 24-hour hackathon, ranked within each track. Every team that presents receives written feedback on its screening, whether shortlisted or not.
+            </p>
           </div>
         </div>
       </section>

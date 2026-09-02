@@ -203,9 +203,9 @@ export default function HomePage() {
           
           <div className="space-y-8">
             <div className="border-l-2 border-accent pl-6 py-1">
-              <h4 className="text-lg font-semibold text-text mb-2">Screening</h4>
+              <h4 className="text-lg font-semibold text-text mb-2">Screening presentation</h4>
               <p className="text-muted leading-relaxed">
-                Teams choose their track and select the problem statement they want to pursue, then submit a proposed solution approach and present it in a live online session. This is an organizer checkpoint for feasibility and scope &mdash; the problem statement remains the team's own choice throughout; organizers review and advise, they do not reassign it. Every team receives feedback on their screening, whether shortlisted or not.
+                After registration closes, teams choose their track and the problem statement they want to pursue, then present a proposed solution approach in a live online screening presentation. Registrations are expected to exceed the capacity of the on-site build, so this round is selective: a panel shortlists around 50 teams across both tracks to advance to the 24-hour hackathon. The problem statement remains the team's own choice throughout &mdash; organizers review and advise, they do not reassign it &mdash; and every team that presents receives feedback on its screening, whether shortlisted or not.
               </p>
             </div>
             <div className="border-l-2 border-accent pl-6 py-1">
@@ -336,6 +336,9 @@ export default function HomePage() {
           <div className="prose prose-p:text-muted max-w-none mb-10">
             <p className="text-lg border-l-2 border-accent pl-4">
               Review both tracks, read the safety protocol, and register your team before 10 September 2026.
+            </p>
+            <p className="text-muted mt-4">
+              Registration is the entry to the screening presentation, an online round held after registration closes. From it, a panel shortlists around 50 teams across both tracks for the 24-hour on-site build. See the <Link href="/timeline" className="text-accent hover:underline">timeline</Link> for how this fits into the schedule.
             </p>
           </div>
           

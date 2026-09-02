@@ -69,6 +69,9 @@ export default function TracksPage() {
               Teams choose which of the five statements in their track to pursue, and that choice is entirely the team's own &mdash; organizers do not assign problem statements. This is deliberate throughout: there is no expected topology, no reference architecture, and no correct component list. Two teams solving the same statement by entirely different means may both score highly.
             </p>
             <p>
+              That choice and the approach behind it are first put forward at the online screening presentation held after registration closes. A panel shortlists around 50 teams across both tracks from this round to take part in the 24-hour on-site build.
+            </p>
+            <p>
               What is assessed is whether your design works under observation, and whether your team can account for it.
             </p>
           </div>

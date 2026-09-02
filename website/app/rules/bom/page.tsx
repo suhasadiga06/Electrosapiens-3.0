@@ -53,7 +53,7 @@ export default function BomPage() {
             <div>
               <h2>Process</h2>
               <p>
-                One week before the event, shortlisted teams receive a BOM sheet template. Teams submit the completed sheet before arrival, and volunteers check physical components against it at the registration desk. A mismatch &mdash; an unlisted purchase, or a total that exceeds the cap &mdash; is treated as a rubric deduction rather than an automatic disqualification.
+                One week before the event, the teams shortlisted from the screening presentation receive a BOM sheet template. Teams submit the completed sheet before arrival, and volunteers check physical components against it at the registration desk. A mismatch &mdash; an unlisted purchase, or a total that exceeds the cap &mdash; is treated as a rubric deduction rather than an automatic disqualification.
               </p>
             </div>
 
