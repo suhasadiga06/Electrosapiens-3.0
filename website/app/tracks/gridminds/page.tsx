@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function GridMindsPage() {
   return (
     <>
-      <section className="pt-24 pb-16 border-b border-border bg-surface2/30">
+      <section className="pt-20 pb-10 border-b border-border bg-surface2/50">
         <div className="section-wrap max-w-4xl">
           <p className="mono-label mb-4 text-accent">Track 2</p>
           <h1 className="font-sora text-4xl md:text-5xl font-bold text-text mb-4">
@@ -28,9 +28,9 @@ export default function GridMindsPage() {
         </div>
       </section>
 
-      <section className="py-16">
+      <section className="py-10 md:py-12">
         <div className="section-wrap max-w-4xl">
-          <h2 className="text-2xl font-sora font-semibold mb-8">Problem Statements</h2>
+          <h2 className="text-2xl font-sora font-semibold mb-6">Problem Statements</h2>
           
           <div className="space-y-4">
             <Accordion title="Theme 1 &mdash; Edge-AI Predictive Maintenance Node">

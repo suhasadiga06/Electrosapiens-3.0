@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 export default function TracksPage() {
   return (
     <>
-      <section className="pt-24 pb-16 border-b border-border bg-surface2/30">
+      <section className="pt-20 pb-10 border-b border-border bg-surface2/50">
         <div className="section-wrap max-w-3xl">
           <p className="mono-label mb-4 text-accent">Hackathon Tracks</p>
           <h1 className="font-sora text-4xl md:text-5xl font-bold text-text mb-6">
@@ -21,7 +21,7 @@ export default function TracksPage() {
         </div>
       </section>
 
-      <section className="py-16 border-b border-border">
+      <section className="py-10 md:py-12 border-b border-border">
         <div className="section-wrap max-w-4xl">
           <h2 className="text-2xl font-sora font-semibold mb-6">Choosing your track</h2>
           <div className="prose max-w-none text-muted">
@@ -41,7 +41,7 @@ export default function TracksPage() {
         </div>
       </section>
 
-      <section className="py-16 border-b border-border bg-surface/30">
+      <section className="py-10 md:py-12 border-b border-border bg-surface2/50">
         <div className="section-wrap max-w-4xl">
           <h2 className="text-2xl font-sora font-semibold mb-6">What each track expects</h2>
           <div className="prose max-w-none text-muted">
@@ -58,7 +58,7 @@ export default function TracksPage() {
         </div>
       </section>
 
-      <section className="py-16 border-b border-border">
+      <section className="py-10 md:py-12 border-b border-border">
         <div className="section-wrap max-w-4xl">
           <h2 className="text-2xl font-sora font-semibold mb-6">A note on solutions</h2>
           <div className="prose max-w-none text-muted">
@@ -78,7 +78,7 @@ export default function TracksPage() {
         </div>
       </section>
 
-      <section className="py-16 border-b border-border bg-surface/30">
+      <section className="py-10 md:py-12 border-b border-border bg-surface2/50">
         <div className="section-wrap">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Track 1 Card */}

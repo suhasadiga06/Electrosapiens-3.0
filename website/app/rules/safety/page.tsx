@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 export default function SafetyPage() {
   return (
     <>
-      <section className="pt-24 pb-12 border-b border-border bg-surface2/30">
+      <section className="pt-20 pb-10 border-b border-border bg-surface2/50">
         <div className="section-wrap max-w-3xl">
           <p className="mono-label mb-4 text-accent">Rules &amp; Regulations</p>
           <h1 className="font-sora text-4xl md:text-5xl font-bold text-text mb-6">
@@ -17,7 +17,7 @@ export default function SafetyPage() {
         </div>
       </section>
 
-      <section className="py-16">
+      <section className="py-10 md:py-12">
         <div className="section-wrap max-w-3xl">
           <div className="safety-notice">
             <div className="safety-notice__icon">
@@ -33,7 +33,7 @@ export default function SafetyPage() {
           </div>
 
           
-          <div className="bg-warn/15 border border-warn/20 rounded-lg p-6 mb-12">
+          <div className="bg-warn/15 border border-warn/20 rounded-lg p-6 mb-8">
             <h2 className="text-xl font-sora font-semibold text-warn mb-4 flex items-center gap-3">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" x2="12" y1="9" y2="13"></line><line x1="12" x2="12.01" y1="17" y2="17"></line></svg>
               Read before you design anything
@@ -45,7 +45,7 @@ export default function SafetyPage() {
             </div>
           </div>
 
-          <div className="prose prose-h3:font-sora prose-h3:text-xl prose-h3:font-bold prose-h3:text-text prose-p:text-muted max-w-none space-y-10">
+          <div className="prose prose-h3:font-sora prose-h3:text-xl prose-h3:font-bold prose-h3:text-text prose-p:text-muted max-w-none space-y-8">
             
             <div>
               <h3>Voltage &amp; power</h3>

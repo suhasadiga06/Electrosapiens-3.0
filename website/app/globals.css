@@ -56,6 +56,14 @@ a { color: inherit; text-decoration: none; }
   color: var(--accent);
 }
 
+/* --- Prose paragraph rhythm ---------------------------------- */
+/* The typography plugin is not in use, and the base reset zeroes
+   every margin, so flowing paragraphs need an explicit rhythm.
+   Kept close to the codebase's own `mt-4` (1rem) convention. */
+.prose p + p,
+.prose p + ul,
+.prose ul + p { margin-top: 1rem; }
+
 /* --- Ticker / marquee ---------------------------------------- */
 @keyframes ticker-scroll {
   0%   { transform: translateX(0); }

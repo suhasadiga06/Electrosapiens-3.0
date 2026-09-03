@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 export default function TimelinePage() {
   return (
     <>
-      <section className="pt-24 pb-12 border-b border-border bg-surface2/30">
+      <section className="pt-20 pb-10 border-b border-border bg-surface2/50">
         <div className="section-wrap max-w-3xl">
           <p className="mono-label mb-4 text-accent">Event Schedule</p>
           <h1 className="font-sora text-4xl md:text-5xl font-bold text-text mb-6">
@@ -18,7 +18,7 @@ export default function TimelinePage() {
         </div>
       </section>
 
-      <section className="py-16 border-b border-border">
+      <section className="py-10 md:py-12 border-b border-border">
         <div className="section-wrap max-w-3xl">
           <h2 className="text-2xl font-sora font-semibold text-text mb-4">Key dates</h2>
 
@@ -50,14 +50,14 @@ export default function TimelinePage() {
         </div>
       </section>
 
-      <section className="py-16">
+      <section className="py-10 md:py-12">
         <div className="section-wrap max-w-3xl">
           <h2 className="text-2xl font-sora font-semibold text-text mb-4">Event-day schedule (skeleton)</h2>
-          <p className="text-muted mb-8">
+          <p className="text-muted mb-6">
             Exact clock times will be announced closer to the event, once the venue and start time are confirmed. The structure below is the relative timeline participants should plan around.
           </p>
 
-          <div className="relative border-l border-border ml-4 md:ml-6 space-y-10 pb-4">
+          <div className="relative border-l border-border ml-4 md:ml-6 space-y-8 pb-4">
             
             <div className="relative pl-8 md:pl-10">
               <div className="absolute w-3 h-3 bg-accent rounded-full -left-[1.5px] top-1.5 -translate-x-1/2 ring-4 ring-surface"></div>

@@ -62,7 +62,7 @@ export default function HomePage() {
       </section>
 
       {/* Track Cards directly below hero */}
-      <section className="pt-12 pb-12 border-b-2 border-slate-200">
+      <section className="py-10 md:py-12 border-b-2 border-slate-200">
         <div className="section-wrap max-w-4xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 
@@ -146,7 +146,7 @@ export default function HomePage() {
       </section>
 
       {/* About the event */}
-      <section className="py-12 border-b-2 border-slate-200">
+      <section className="py-10 md:py-12 border-b-2 border-slate-200">
         <div className="section-wrap max-w-4xl">
           <h2 className="text-3xl font-sora font-semibold mb-6">About the event</h2>
           <h3 className="text-xl font-sora font-medium text-text mb-4">An engineering event, not a demonstration event</h3>
@@ -165,12 +165,12 @@ export default function HomePage() {
       </section>
 
       {/* What the event asks of participants */}
-      <section className="py-12 border-b-2 border-slate-200 bg-surface2/30">
+      <section className="py-10 md:py-12 border-b-2 border-slate-200 bg-surface2/50">
         <div className="section-wrap max-w-4xl">
           <h2 className="text-3xl font-sora font-semibold mb-6">What the event asks of participants</h2>
-          <h3 className="text-xl font-sora font-medium text-text mb-8">Three commitments</h3>
-          
-          <div className="space-y-8">
+          <h3 className="text-xl font-sora font-medium text-text mb-6">Three commitments</h3>
+
+          <div className="space-y-6">
             <div>
               <h4 className="text-lg font-semibold text-text mb-2">Design decisions are yours, and are yours to defend.</h4>
               <p className="text-muted leading-relaxed">
@@ -196,12 +196,12 @@ export default function HomePage() {
 
 
       {/* Structure of the event */}
-      <section className="py-12 border-b-2 border-slate-200 bg-surface2/30">
+      <section className="py-10 md:py-12 border-b-2 border-slate-200">
         <div className="section-wrap max-w-4xl">
           <h2 className="text-3xl font-sora font-semibold mb-6">Structure of the event</h2>
-          <h3 className="text-xl font-sora font-medium text-text mb-8">From proposal to results</h3>
-          
-          <div className="space-y-8">
+          <h3 className="text-xl font-sora font-medium text-text mb-6">From proposal to results</h3>
+
+          <div className="space-y-6">
             <div className="border-l-2 border-accent pl-6 py-1">
               <h4 className="text-lg font-semibold text-text mb-2">Screening presentation</h4>
               <p className="text-muted leading-relaxed">
@@ -221,7 +221,7 @@ export default function HomePage() {
               </p>
             </div>
           </div>
-          <div className="mt-8">
+          <div className="mt-6">
             <Link href="/timeline" className="text-accent font-medium hover:underline">
               See the full event-day timeline &rarr;
             </Link>
@@ -230,7 +230,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. Safety notice */}
-      <section className="py-12 bg-surface/50 border-b-2 border-slate-200">
+      <section className="py-10 md:py-12 bg-surface2/50 border-b-2 border-slate-200">
         <div className="section-wrap max-w-3xl mx-auto text-center">
           <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-warn/15 text-warn mb-6">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" x2="12" y1="9" y2="13"></line><line x1="12" x2="12.01" y1="17" y2="17"></line></svg>
@@ -252,9 +252,9 @@ export default function HomePage() {
       </section>
 
       {/* Steering Committee */}
-      <section className="py-12 border-b-2 border-slate-200">
+      <section className="py-10 md:py-12 border-b-2 border-slate-200">
         <div className="section-wrap max-w-6xl">
-          <h2 className="text-3xl font-sora font-semibold mb-12 text-center md:text-left">Steering Committee</h2>
+          <h2 className="text-3xl font-sora font-semibold mb-8 text-center md:text-left">Steering Committee</h2>
 
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-10">
 
@@ -330,10 +330,10 @@ export default function HomePage() {
       </section>
       
       {/* 3. Registration Block */}
-      <section id="registration" className="py-12 border-b-2 border-slate-200 scroll-mt-16 bg-surface2/30">
+      <section id="registration" className="py-10 md:py-12 border-b-2 border-slate-200 scroll-mt-16 bg-surface2/50">
         <div className="section-wrap max-w-3xl">
           <h2 className="text-3xl font-sora font-semibold mb-6">Ready to build?</h2>
-          <div className="prose prose-p:text-muted max-w-none mb-10">
+          <div className="prose prose-p:text-muted max-w-none mb-8">
             <p className="text-lg border-l-2 border-accent pl-4">
               Review both tracks, read the safety protocol, and register your team before 10 September 2026.
             </p>
@@ -371,7 +371,7 @@ export default function HomePage() {
       </section>
 
       {/* 6. Document Access */}
-      <section className="py-12 text-center border-t-2 border-slate-200">
+      <section className="py-10 md:py-12 text-center border-t-2 border-slate-200">
         <div className="section-wrap">
           <div className="bg-white border border-border rounded-lg overflow-hidden py-10 sm:py-16 flex items-center justify-center px-4 sm:px-8 max-w-4xl mx-auto shadow-sm">
             <a
@@ -388,7 +388,7 @@ export default function HomePage() {
       </section>
 
       {/* SDG alignment */}
-      <section className="py-12 border-t-2 border-slate-200 bg-surface2/30">
+      <section className="py-10 md:py-12 border-t-2 border-slate-200 bg-surface2/50">
         <div className="section-wrap max-w-4xl">
           <div className="flex flex-wrap justify-center gap-5">
             <img

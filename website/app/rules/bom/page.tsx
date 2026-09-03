@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 export default function BomPage() {
   return (
     <>
-      <section className="pt-24 pb-12 border-b border-border bg-surface2/30">
+      <section className="pt-20 pb-10 border-b border-border bg-surface2/50">
         <div className="section-wrap max-w-3xl">
           <p className="mono-label mb-4 text-accent">Rules &amp; Regulations</p>
           <h1 className="font-sora text-4xl md:text-5xl font-bold text-text mb-6">
@@ -17,9 +17,9 @@ export default function BomPage() {
         </div>
       </section>
 
-      <section className="py-16">
+      <section className="py-10 md:py-12">
         <div className="section-wrap max-w-3xl">
-          <div className="prose prose-h2:font-sora prose-h2:text-2xl prose-h2:font-semibold prose-h2:text-text prose-p:text-muted prose-li:text-muted max-w-none space-y-12">
+          <div className="prose prose-h2:font-sora prose-h2:text-2xl prose-h2:font-semibold prose-h2:text-text prose-p:text-muted prose-li:text-muted max-w-none space-y-8">
             
             <div>
               <h2>What goes on the sheet</h2>
