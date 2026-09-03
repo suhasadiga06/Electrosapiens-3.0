@@ -355,32 +355,22 @@ export default function HomePage() {
             <p>Every participant is expected to stay alert, follow instructions, and take full responsibility for their own safety and their team's throughout the event.</p>
           </div>
 
-          <div className="bg-white border border-border rounded-lg overflow-hidden py-10 sm:py-16 flex items-center justify-center px-4 sm:px-8">
-            <div className="w-full h-full max-w-4xl mx-auto text-center">
-              <a 
-                href="https://docs.google.com/forms/d/e/1FAIpQLScITFB4fsYR3AZVr44ayIux9RFROXciMh0seuIJa9i_y8fXzw/viewform?usp=publish-editor" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center px-6 py-3 bg-[#1E293B] hover:bg-slate-800 text-white font-medium rounded-md transition-colors shadow-sm"
-              >
-                Open Registration Form &rarr;
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 6. Document Access */}
-      <section className="py-10 md:py-12 text-center border-t-2 border-slate-200">
-        <div className="section-wrap">
-          <div className="bg-white border border-border rounded-lg overflow-hidden py-10 sm:py-16 flex items-center justify-center px-4 sm:px-8 max-w-4xl mx-auto shadow-sm">
+          <div className="grid grid-cols-1 sm:grid-cols-2 rounded-lg overflow-hidden shadow-sm bg-[#1E293B] text-white divide-y sm:divide-y-0 sm:divide-x divide-white/15">
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLScITFB4fsYR3AZVr44ayIux9RFROXciMh0seuIJa9i_y8fXzw/viewform?usp=publish-editor"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 px-6 py-6 font-medium text-center hover:bg-slate-800 transition-colors"
+            >
+              Open Registration Form <span aria-hidden="true">&rarr;</span>
+            </a>
             <a
               href="https://drive.google.com/drive/folders/1r86zCmzlUfv9DKJ4g08agu_4qFrzapWI?usp=drive_link"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-8 py-4 bg-[#1E293B] hover:bg-slate-800 text-white rounded-md shadow-sm text-lg font-medium transition-colors"
+              className="flex items-center justify-center gap-2 px-6 py-6 font-medium text-center hover:bg-slate-800 transition-colors"
             >
-              <svg className="w-5 h-5 mr-3 text-white/80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+              <svg className="w-5 h-5 text-white/70 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
               Open Official Rulebook &amp; Themes
             </a>
           </div>
@@ -388,7 +378,7 @@ export default function HomePage() {
       </section>
 
       {/* SDG alignment */}
-      <section className="py-10 md:py-12 border-t-2 border-slate-200 bg-surface2/50">
+      <section className="py-10 md:py-12">
         <div className="section-wrap max-w-4xl">
           <div className="flex flex-wrap justify-center gap-5">
             <img
