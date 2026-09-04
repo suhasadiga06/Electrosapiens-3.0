@@ -42,7 +42,7 @@ Render each of the following as an individual card or accordion item.
 
 **Scenario:** Solar panels are inefficient unless operated at their exact optimal voltage/current point, which shifts constantly. A system that simply connects a load directly to the panel leaves real energy unharvested as conditions change through the day.
 
-**Objective:** Build a synchronous buck converter and program continuous maximum-power-point tracking. The converter should track genuine changes in irradiance, including sudden shading, without losing stability.
+**Objective:** Build a converter and program continuous maximum-power-point tracking. The converter should track genuine changes in irradiance, including sudden shading, without losing stability.
 
 ---
 
