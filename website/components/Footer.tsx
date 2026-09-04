@@ -32,8 +32,8 @@ export default function Footer() {
           <p className="text-xs text-muted font-mono">
             Electrosapiens 3.0 &mdash; IEEE PES Bangalore Chapter Flagship Event | Department of Electrical and Electronics Engineering GAT
           </p>
-          <p className="text-xs font-mono text-muted text-right whitespace-nowrap">
-            Designed &amp; built by <span className="text-text font-medium">Suhas Adiga</span>
+          <p className="text-xs font-mono font-bold text-text text-right whitespace-nowrap">
+            &mdash; Suhas Adiga
           </p>
         </div>
       </div>
