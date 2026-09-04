@@ -28,9 +28,12 @@ export default function Footer() {
             </a>
           </nav>
         </div>
-        <div className="mt-8 pt-6 border-t border-border">
+        <div className="mt-8 pt-6 border-t border-border flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <p className="text-xs text-muted font-mono">
             Electrosapiens 3.0 &mdash; IEEE PES Bangalore Chapter Flagship Event | Department of Electrical and Electronics Engineering GAT
+          </p>
+          <p className="text-xs font-mono text-muted text-right whitespace-nowrap">
+            Designed &amp; built by <span className="text-text font-medium">Suhas Adiga</span>
           </p>
         </div>
       </div>

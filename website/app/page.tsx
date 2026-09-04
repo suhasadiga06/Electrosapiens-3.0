@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import Image from "next/image"
 import CopyPhone from "@/components/CopyPhone"
+import EventCountdown from "@/components/EventCountdown"
 
 export const metadata: Metadata = {
   title: "Home",
@@ -43,13 +44,26 @@ export default function HomePage() {
             IEEE PES BANGALORE CHAPTER &mdash; FLAGSHIP EVENT<br />
             DEPARTMENT OF ELECTRICAL AND ELECTRONICS ENGINEERING, GAT
           </p>
-          <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#1E293B] mb-4 px-2">
-            Electrosapiens 3.0
-          </h1>
+
+          {/* Countdown burst — its own line above the heading until there's side room for it */}
+          <div className="mb-2 mt-1 flex w-full justify-end pr-2 sm:pr-10 xl:hidden">
+            <EventCountdown />
+          </div>
+
+          {/* Heading + countdown burst pinned to its upper-right on wide screens */}
+          <div className="relative flex w-full flex-col items-center">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#1E293B] mb-4 px-2">
+              Electrosapiens 3.0
+            </h1>
+            <div className="pointer-events-none absolute right-0 -top-20 hidden xl:block 2xl:-right-12">
+              <EventCountdown />
+            </div>
+          </div>
+
           <p className="text-base sm:text-lg md:text-xl font-bold uppercase tracking-wide text-slate-800 mb-6 max-w-2xl mx-auto px-4">
             A 24 HOUR HARDWARE HACKATHON
           </p>
-          
+
           <a
             href="https://docs.google.com/forms/d/e/1FAIpQLScITFB4fsYR3AZVr44ayIux9RFROXciMh0seuIJa9i_y8fXzw/viewform?usp=publish-editor"
             target="_blank"
