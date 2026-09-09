@@ -45,24 +45,29 @@ export default function HomePage() {
             DEPARTMENT OF ELECTRICAL AND ELECTRONICS ENGINEERING, GAT
           </p>
 
-          {/* Countdown burst — its own line above the heading until there's side room for it */}
-          <div className="mb-2 mt-1 flex w-full justify-end pr-2 sm:pr-10 xl:hidden">
-            <EventCountdown />
-          </div>
-
-          {/* Heading + countdown burst pinned to its upper-right on wide screens */}
+          {/* Heading block + countdown burst */}
           <div className="relative flex w-full flex-col items-center">
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#1E293B] mb-4 px-2">
-              Electrosapiens 3.0
-            </h1>
+            <div className="relative flex w-full flex-col items-center">
+              <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#1E293B] mb-4 px-2">
+                {/* keep "3.0" on its own line on phones so the badge has a clean slot beside it */}
+                <span className="block sm:inline">Electrosapiens</span>{" "}
+                <span className="block sm:inline">3.0</span>
+              </h1>
+              {/* mobile / tablet: compact burst tucked into the whitespace right of the "3.0" line */}
+              <div className="pointer-events-none absolute bottom-1 right-1 sm:translate-x-3 md:translate-x-5 lg:translate-x-0 xl:hidden">
+                <EventCountdown size="sm" />
+              </div>
+            </div>
+
+            <p className="text-base sm:text-lg md:text-xl font-bold uppercase tracking-wide text-slate-800 mb-6 max-w-2xl mx-auto px-4">
+              A 24 HOUR HARDWARE HACKATHON
+            </p>
+
+            {/* desktop: full burst pinned to the empty space above-right of the heading */}
             <div className="pointer-events-none absolute right-0 -top-20 hidden xl:block 2xl:-right-12">
               <EventCountdown />
             </div>
           </div>
-
-          <p className="text-base sm:text-lg md:text-xl font-bold uppercase tracking-wide text-slate-800 mb-6 max-w-2xl mx-auto px-4">
-            A 24 HOUR HARDWARE HACKATHON
-          </p>
 
           <a
             href="https://docs.google.com/forms/d/e/1FAIpQLScITFB4fsYR3AZVr44ayIux9RFROXciMh0seuIJa9i_y8fXzw/viewform?usp=publish-editor"
