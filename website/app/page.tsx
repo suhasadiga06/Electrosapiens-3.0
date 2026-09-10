@@ -354,7 +354,7 @@ export default function HomePage() {
           <h2 className="text-3xl font-sora font-semibold mb-6">Ready to build?</h2>
           <div className="prose prose-p:text-muted max-w-none mb-8">
             <p className="text-lg border-l-2 border-accent pl-4">
-              Review both tracks, read the safety protocol, and register your team before 10 September 2026.
+              Review both tracks, read the safety protocol, and register your team before 14 September 2026.
             </p>
             <p className="text-muted mt-4">
               Registration is the entry to the screening presentation, an online round held after registration closes. From it, a panel shortlists around 50 teams across both tracks for the 24-hour on-site build. See the <Link href="/timeline" className="text-accent hover:underline">timeline</Link> for how this fits into the schedule.
