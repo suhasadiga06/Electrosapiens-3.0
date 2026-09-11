@@ -101,6 +101,9 @@ a { color: inherit; text-decoration: none; }
   will-change: transform;
 }
 .ticker-track:hover { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; }
+}
 
 /* --- Risk disclaimer ----------------------------------------- */
 .risk-disclaimer {
