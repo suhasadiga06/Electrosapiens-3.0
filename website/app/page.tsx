@@ -80,26 +80,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Registration deadline sticker — animated ticker */}
-      <section className="bg-[#B91C1C] text-white py-2.5 border-b border-border overflow-hidden">
-        <span className="sr-only">Registrations close on 14 September 2026 — register your team now.</span>
-        <div className="ticker-track" aria-hidden="true">
-          {[0, 1].map((i) => (
-            <span key={i} className="flex items-center">
-              {[
-                "Registrations close on 14 September 2026",
-                "Register your team now",
-              ].map((item) => (
-                <span key={item} className="font-mono text-xs sm:text-sm font-semibold uppercase tracking-widest px-8">
-                  {item}
-                  <span className="mx-6 opacity-60">&#9733;</span>
-                </span>
-              ))}
-            </span>
-          ))}
-        </div>
-      </section>
-
       {/* Track Cards directly below hero */}
       <section className="py-10 md:py-12 border-b-2 border-slate-200">
         <div className="section-wrap max-w-4xl mx-auto">
@@ -374,7 +354,7 @@ export default function HomePage() {
           <h2 className="text-3xl font-sora font-semibold mb-6">Ready to build?</h2>
           <div className="prose prose-p:text-muted max-w-none mb-8">
             <p className="text-lg border-l-2 border-accent pl-4">
-              Review both tracks, read the safety protocol, and register your team before 14 September 2026.
+              Review both tracks, read the safety protocol, and register your team before the deadline.
             </p>
             <p className="text-muted mt-4">
               Registration is the entry to the screening presentation, an online round held after registration closes. From it, a panel shortlists around 50 teams across both tracks for the 24-hour on-site build. See the <Link href="/timeline" className="text-accent hover:underline">timeline</Link> for how this fits into the schedule.

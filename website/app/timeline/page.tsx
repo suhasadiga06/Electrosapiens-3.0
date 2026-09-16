@@ -25,7 +25,7 @@ export default function TimelinePage() {
           <div className="overflow-hidden border border-border rounded-lg bg-surface text-sm md:text-base">
             <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
               <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Registration closes</div>
-              <div className="p-4 sm:w-1/2 text-text font-semibold">14 September 2026</div>
+              <div className="p-4 sm:w-1/2 text-muted italic">Dates will be announced</div>
             </div>
             <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
               <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Screening presentation</div>
