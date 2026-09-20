@@ -29,11 +29,11 @@ export default function TimelinePage() {
             </div>
             <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
               <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Screening presentation</div>
-              <div className="p-4 sm:w-1/2 text-muted italic">Dates will be announced</div>
+              <div className="p-4 sm:w-1/2 text-text font-semibold">Details provided in their respective WhatsApp groups</div>
             </div>
             <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
               <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Screening results</div>
-              <div className="p-4 sm:w-1/2 text-muted italic">Dates will be announced</div>
+              <div className="p-4 sm:w-1/2 text-text font-semibold">20 September 2026</div>
             </div>
             <div className="flex flex-col sm:flex-row border-b border-border last:border-b-0">
               <div className="p-4 sm:w-1/2 font-medium text-text bg-surface2/50 sm:bg-transparent sm:border-r border-border">Final event</div>
